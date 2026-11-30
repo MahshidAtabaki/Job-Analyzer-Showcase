@@ -19,8 +19,9 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 2. **Pick a job and go step by step.** Nothing runs until you ask, and each step shows its result
    and waits for you before the next one
    (see [Product thinking](#product-thinking-spend-only-on-what-decides)):
-   1. **Visa sponsorship, free:** today's **UK Register of Licensed Sponsors** (from gov.uk) is checked
-      for the company. No AI is used. If they can't sponsor your visa, you can stop right there.
+   1. **Visa sponsorship, free:** the job description is read for what it says about visas ("we can't
+      sponsor", "you must already have the right to work in the UK", "sponsorship available"), and today's
+      **UK Register of Licensed Sponsors** (from gov.uk) is checked for the company. No AI is used. If they can't sponsor your visa, you can stop right there.
    2. **The company:** Claude researches it on the web (what it does, funding, revenue, runway,
       headcount and risks), with a small, fixed research budget. Your CV isn't sent.
    3. **Your fit:** if you like the company, Claude compares the job with your CV and profile, reusing
@@ -53,14 +54,17 @@ needed, and made each later step something the user asks for:
 
 | Step | What it answers | If it fails | Cost (tokens, estimated) |
 |---|---|---|---|
-| 1. Sponsor register | Can they sponsor my visa? | Stop. Nothing else matters. | 0 (no AI) |
+| 1. Visa: job ad + sponsor register | Will they sponsor my visa for this role? | Stop. Nothing else matters. | 0 (no AI) |
 | 2. Company research | What is it, is the money and runway healthy? | User stops here. | ~10k to 20k, on request |
 | 3. Fit with my CV | Am I a match, and where are the gaps? | User stops here. | ~12k to 18k, on request |
 | 4. Cover letter, CV, interview prep | Help me apply | | ~15k to 20k each, on request |
 
 **Steps added**
 
-- **A free sponsorship gate** before any AI: a register lookup in code. Jobs that fail never reach Claude.
+- **A free sponsorship gate** before any AI, in code: the job description is read for what it says about
+  visas ("we can't offer sponsorship", "you must already have the right to work in the UK", "sponsorship
+  available"), and the company is looked up on the sponsor register. The ad wins when it is explicit,
+  because a licensed sponsor can still refuse for a given role. Jobs that fail never reach Claude.
 - **A company only step** that sends no CV and has a hard research budget (4 searches, 2 fetches; there was
   no limit before).
 - **User approval checkpoints:** every step shows its result and waits for a click before the next one
