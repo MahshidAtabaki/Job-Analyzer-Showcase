@@ -19,14 +19,18 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 2. **Pick a job and go step by step.** Nothing runs until you ask, and each step shows its result
    and waits for you before the next one
    (see [Product thinking](#product-thinking-spend-only-on-what-decides)):
-   1. **Visa sponsorship, free:** the job description is read for what it says about visas ("we can't
-      sponsor", "you must already have the right to work in the UK", "sponsorship available"), and today's
+   1. **Visa sponsorship, free:** the job description and the company's own application form (the page
+      LinkedIn's Apply button opens) are read for what they say about visas ("we can't sponsor", "you must
+      already have the right to work in the UK", "sponsorship available"), and today's
       **UK Register of Licensed Sponsors** (from gov.uk) is checked for the company. No AI is used. If they can't sponsor your visa, you can stop right there.
-   2. **The company:** Claude researches it on the web (what it does, funding, revenue, runway,
+   2. **Company financial status:** Claude researches it on the web (what it does, funding, revenue, runway,
       headcount and risks), with a small, fixed research budget. Your CV isn't sent.
    3. **Your fit:** if you like the company, Claude compares the job with your CV and profile, reusing
       the company research instead of searching again.
    4. **Cover letter, tailored CV and interview prep:** only for the jobs you decide to apply to.
+   A horizontal stepper shows where you are and what each step found, and each job shows the company's
+   type, size, founding year and **funding stage** (Seed, Series A, B, C…). **See company insights** opens
+   LinkedIn Premium's numbers: headcount over time, growth, the design team's size and people by team.
 3. **Get a straight answer.** One card with a fit score out of 10, a verdict (for example
    *Apply with caveats*) and a one line summary, followed by:
    - **Visa:** whether the company can sponsor a **Skilled Worker** or **Scale-up** visa, with the
@@ -38,6 +42,58 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 4. **Apply with Claude beside you.** A chat panel sits next to the report. Ask for a tailored CV or a
    cover letter, or paste application questions, and download the result as a PDF.
 5. **Track where every job stands:** Saved → Analyzed → Applying → Applied.
+
+## Changelog
+
+### 8 December 2026
+
+**1. A clearer step-by-step flow**
+
+- **Why:** the progress view was a vertical list of four circles with the next step in bold. It didn't
+  show what each step had found or what to do next, and when no sponsor was found the only way on was a
+  button called "Research the company anyway".
+- **What changed:** a horizontal stepper at the top of the analysis shows each step as done, current,
+  running or "no sponsor", with its result underneath (for example *No sponsor found* or
+  *Health: Healthy*). Under it, one card explains the current step: what step 1 found and where it looked,
+  then the next step with its button. Step 2 is now called **Company financial status**, the button just
+  says **Research the company**, and step 1 has a **Check again** button.
+
+**2. Company stage and LinkedIn Premium insights on every job**
+
+- **Why:** as a designer, a Series A startup with three designers and a shrinking headcount is a very
+  different job from a Series D company with a 40-person design team. Finding that out meant opening
+  LinkedIn Premium's Insights page by hand for every company.
+- **What changed:**
+  - A **funding stage** pill (Seed, Series A, B, C…) at the top of each job. It comes from LinkedIn
+    Premium's funding data, else the job description, else Claude's company research. Hovering shows the
+    source.
+  - A **See company insights** button under the company details (it already shows the design team size)
+    opens a card with: employees and growth over 6 months, 1 year and 2 years; the **design team** size
+    and its share of the company; open jobs; funding; a **headcount over time** chart (hover for each
+    month, or show it as a table); and **people by team**, with Design highlighted.
+  - The extension reads the company's Insights page out of sight, in a sandboxed frame that can't take
+    over your tab. It reads one company at a time and keeps each result for 3 days: right after you save
+    a job, and a few companies with each hourly sync. No Claude is used.
+
+**3. The visa check also reads the company's application form**
+
+- **Why:** many companies only say "we're unable to sponsor visas" on their own application form (the
+  page LinkedIn's Apply button opens), not in the LinkedIn ad. Step 1 could say "they can sponsor", and
+  you'd only find out after spending Claude on company research, or halfway through the form.
+- **What changed:**
+  - The extension now collects where each job's Apply button goes; the dashboard also reads it from
+    LinkedIn's public job page.
+  - Step 1 reads that page: Greenhouse and Lever through their public job APIs, including the form's
+    questions, and any other page as text, including the data that pages built in the browser (Ashby and
+    others) keep inside the page.
+  - A "no sponsorship" in the ad **or** the form stops the flow. A form question such as "Will you now or
+    in the future require sponsorship?" is shown to you, but doesn't count either way.
+  - Step 1 now lists three sources: the sponsor register, the job description and the application form,
+    each with the exact sentence found. It's still free and uses no Claude.
+  - Known limits: Workday pages build almost everything in the browser and may not be readable (you get a
+    link to check yourself), and LinkedIn Easy Apply jobs have no company form.
+
+The dashboard and the extension update themselves on the laptop: nothing to install by hand.
 
 ## Product thinking: spend only on what decides
 
