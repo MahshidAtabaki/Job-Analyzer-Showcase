@@ -105,6 +105,22 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
   - The dashboard now reloads to a new version as soon as you're not typing, and shows its version at
     the bottom of the jobs list.
 
+**Two CVs: one for designer jobs, one for PM jobs**
+
+- **Why:** you apply to both product designer and product manager roles, and the two CVs tell different
+  stories. Checking a PM job against the designer CV undersold the product work and scored the fit
+  against the wrong story.
+- **What changed:**
+  - The profile has two CV slots, **Designer CV** and **PM CV**, each with its own upload, file and
+    editable text.
+  - PM jobs (product manager, product owner, head of product and so on, by job title, the same rule as the
+    **PM** tab) are checked against the PM CV, and Claude is told to judge them as a PM application.
+    Everything else uses the designer CV. Until a PM CV is added, PM jobs fall back to the designer CV.
+  - The chat uses the same CV, so tailored CVs and cover letters for a PM job start from the PM CV.
+  - The fit step says which CV it will use, and the report says which one it was checked against.
+  - Removing the PM CV sends PM jobs back to the designer CV. Both CVs are copied when you bring your data
+    over to the website.
+
 ### 8 December 2026
 
 **1. A clearer step-by-step flow**
