@@ -86,6 +86,25 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
   - It only informs: nothing is blocked or hidden, and whether to apply is your call.
   - Jobs saved earlier are checked once when the dashboard starts.
 
+**Designer / PM tabs above the jobs list, and the chat box clears when you press Enter**
+
+- **Why:** the list mixes product designer and product manager jobs, and they're reviewed with different
+  eyes. And in the Claude chat, pressing Enter sometimes left the typed text sitting in the box instead of
+  sending it: if Claude was still writing the previous reply, the message was refused with a small notice
+  and the text stayed; voice typing could also put the text back after sending; and an open dashboard
+  could keep running old code after an update, because the reload was skipped whenever a box had focus.
+- **What changed:**
+  - New tabs above **All / To review / Sponsors / Applied**: **All**, **Designer**, **PM** and **Other**
+    (only when there is one), each with a count. They're based on the job title, and the filters below
+    them count only that kind of role. The tab you pick is remembered.
+  - Enter always empties the box. If Claude is still replying, your message waits at the bottom of the
+    chat ("Sends when Claude finishes", with **Cancel**) and sends itself when the reply is done.
+  - Voice typing can no longer refill the box after a message is sent.
+  - If the app restarted in the middle of a reply, the chat is no longer stuck as busy for six minutes:
+    it's freed within seconds.
+  - The dashboard now reloads to a new version as soon as you're not typing, and shows its version at
+    the bottom of the jobs list.
+
 ### 8 December 2026
 
 **1. A clearer step-by-step flow**
