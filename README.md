@@ -69,6 +69,23 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
   - Fixes: the fit score under the stepper now reads out of 10, and the dashboard switches to the progress
     view straight away when you start a step.
 
+**Security clearance (SC, DV) is flagged as soon as a job arrives**
+
+- **Why:** some roles ask "Do you currently hold or are you willing to undergo UK National Security
+  clearance to SC?". SC usually needs at least 5 years' continuous UK residency (DV about 10), which can
+  rule a job out for someone on a work visa. It was easy to miss: it's often only in the application
+  form, and finding it late wastes the analysis and the time spent applying.
+- **What changed:**
+  - When a job comes in from LinkedIn, its job description and its application form are read for
+    security clearance: SC, DV, "national security clearance" or vetting, a required number of years of
+    UK residency, and the lighter BPSS and NPPV checks. It's free and uses no Claude. The form is read
+    once per link, and again during the visa check.
+  - A red box at the top of the job says which clearance it asks for and how many years of residency
+    that usually needs, with the exact sentences and where they came from. BPSS and NPPV show as a
+    lighter note. The jobs list shows an **SC clearance** (or **DV clearance**) pill.
+  - It only informs: nothing is blocked or hidden, and whether to apply is your call.
+  - Jobs saved earlier are checked once when the dashboard starts.
+
 ### 8 December 2026
 
 **1. A clearer step-by-step flow**
