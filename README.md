@@ -25,8 +25,11 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
       **UK Register of Licensed Sponsors** (from gov.uk) is checked for the company. No AI is used. If they can't sponsor your visa, you can stop right there.
    2. **Company financial status:** Claude researches it on the web (what it does, funding, revenue, runway,
       headcount and risks), with a small, fixed research budget. Your CV isn't sent.
-   3. **Your fit:** if you like the company, Claude compares the job with your CV and profile, reusing
-      the company research instead of searching again.
+   3. **Your fit:** Claude compares the job with your CV and profile, reusing the company research when
+      there is some instead of searching again.
+
+   Steps 2 and 3 are separate: after the visa check, skip the company research and go straight to your
+   fit, or run both at once, side by side.
    4. **Cover letter, tailored CV and interview prep:** only for the jobs you decide to apply to.
    A horizontal stepper shows where you are and what each step found, and each job shows the company's
    type, size, founding year and **funding stage** (Seed, Series A, B, C…). **See company insights** opens
@@ -44,6 +47,27 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 5. **Track where every job stands:** Saved → Analyzed → Applying → Applied.
 
 ## Changelog
+
+### 10 December 2026
+
+**Company research and the fit check are now separate steps: either one, or both at once**
+
+- **Why:** after the visa check, the flow made you research the company before you could see your fit.
+  Often the company doesn't need more research: once you know they can sponsor you, the only question
+  left is whether you fit. Forcing step 2 first cost time and Claude usage (up to 4 web searches) on jobs
+  where it didn't change the decision.
+- **What changed:**
+  - After step 1, steps 2 (**Company financial status**) and 3 (**Your fit**) sit side by side, each with
+    its own button, in any order. The stepper joins them with a dashed line to show they're separate.
+  - **Do both at once** runs the two as two Claude runs side by side, so it takes about as long as the
+    slower one instead of the two added up. **Stop** stops both.
+  - **Your fit on its own** works without company research: it uses the free visa check instead, and the
+    report says the company wasn't researched. If you research the company later, it's added to the same
+    report. When the research is already there, the fit check still uses it.
+  - Once your fit is done, step 4 (cover letter, tailored CV, interview prep) opens, and the company step
+    stays available as **Optional**.
+  - Fixes: the fit score under the stepper now reads out of 10, and the dashboard switches to the progress
+    view straight away when you start a step.
 
 ### 8 December 2026
 
