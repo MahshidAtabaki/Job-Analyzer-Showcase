@@ -48,6 +48,30 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 
 ## Changelog
 
+### 18 December 2026
+
+**The numbers on the All / Designer / PM tabs count only open jobs**
+
+- **Why:** the tabs counted every job that wasn't removed, including ones you'd already applied to, so the
+  number didn't say how much was left to look at.
+- **What changed:** each tab now counts the jobs that are still open: not marked as applied and not
+  removed. Hover a tab to see that spelled out. The All / To review / Sponsors / Applied filters below are
+  unchanged.
+
+**Add a job by hand**
+
+- **Why:** some jobs come from company sites, referrals or other boards, not LinkedIn, and there was no
+  way to put them in the dashboard.
+- **What changed:**
+  - An **Add job** button next to the search box opens a short form: job title (the only required
+    field), company, location, a link, and the job description.
+  - The title decides whether it goes under **Designer**, **PM** or **Other**, with the same rule as the
+    tabs. The form shows the guess as you type and you can change it before saving.
+  - After saving, the dashboard switches to that tab and opens the job, ready for the visa check. PM jobs
+    you add are checked against your PM CV, like ones from LinkedIn.
+  - Any job can be moved to another group later from its **⋯** menu (**Move to Designer / PM / Other**),
+    which also changes which CV it's checked against.
+
 ### 10 December 2026
 
 **Company research and the fit check are now separate steps: either one, or both at once**
