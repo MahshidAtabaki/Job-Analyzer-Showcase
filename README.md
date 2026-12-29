@@ -48,6 +48,25 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 
 ## Changelog
 
+### 29 December 2026
+
+**The fit score no longer counts visa sponsorship**
+
+- **Why:** the fit score should say how well your skills and experience match the job. But the fit step
+  was told to "weigh visa sponsorship in the verdict and headline", and it was given the visa result, so a
+  company that can't sponsor could pull a strong match down, and "no sponsorship" showed up as a weakness.
+  Visa is its own question, and step 1 already answers it.
+- **What changed:**
+  - The fit step no longer receives any visa information (neither the visa check nor the visa part of the
+    company research), and it's told to score only your CV and LinkedIn against the job: responsibilities,
+    must haves, seniority, domain, and the company's stage when researched. Even when the job ad says it
+    doesn't sponsor, the score, verdict, headline, strengths and gaps leave that out.
+  - Company health can still shape the verdict, but not the score.
+  - The skill itself now says the same in Step 5, so it holds outside the dashboard too.
+  - Under the score, a short line says what it measures.
+  - Older fit reports that talk about sponsorship show **This score may count the visa** with a
+    **Re-check my fit** button (no web searches). The company research is kept.
+
 ### 18 December 2026
 
 **The numbers on the All / Designer / PM tabs count only open jobs**
