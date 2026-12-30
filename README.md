@@ -48,6 +48,25 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 
 ## Changelog
 
+### 30 December 2026
+
+**Re-check the fit when your CV changes**
+
+- **Why:** when you update a CV, every fit score made before is based on the old one, and there was no way
+  to tell which ones, or to redo just those.
+- **What changed:**
+  - Each fit check now remembers which CV it used (designer or PM) and a fingerprint of its text.
+  - When that CV has changed since, a box next to the fit score says so ("Your designer CV changed 2 days
+    ago, after this fit check") with a **Re-check my fit** button. Nothing re-runs on its own: it's your
+    call, job by job. A re-check runs only the fit step (no web searches) and keeps the company research.
+  - It also shows when a PM job got a PM CV after it was checked with the designer CV.
+  - Changes to spacing or line breaks don't count, and changing a CV back to what it was makes the box go
+    away.
+  - Jobs checked with an old CV show a small **CV changed** pill in the jobs list, and after you save or
+    upload a CV a notice says how many fit checks used the old one.
+  - Fit checks made before this update are compared by date: if the CV was uploaded or edited after the
+    check, the box shows.
+
 ### 29 December 2026
 
 **The fit score no longer counts visa sponsorship**
