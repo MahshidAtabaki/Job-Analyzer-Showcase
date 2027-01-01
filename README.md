@@ -48,6 +48,28 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 
 ## Changelog
 
+### 2 January 2027 (later)
+
+**Application answers in copyable boxes, written to match the real problem**
+
+- **Why:** answers to application questions came as ordinary chat text, mixed with notes, so copying just
+  the answer was fiddly. And answers tended to echo the job's keywords ("you want design systems, I have
+  design systems"), open with company names ("At Perlego, I..."), stack examples, and repeat themselves.
+- **What changed:**
+  - Each answer you'll paste into a form comes in its own box, under the question, with a word and
+    character count and a **Copy** button that copies clean text. Notes and questions for you stay
+    outside the boxes. Yes/no and factual fields are answered in normal text.
+  - Claude checks its sources in a fixed order: your CV first, then everything else it knows about you
+    (LinkedIn, your notes, what you've said in the chat), then the job description, then the fit analysis
+    (strengths, gaps, and which experience answers which requirement). If a question needs experience it
+    can't find, it asks you before writing that answer.
+  - It matches the problem, not the keyword: it works out what problem the company is trying to solve and
+    shows how you solved that same problem before, with what you did and what changed.
+  - It writes like a person talks: first person, full sentences, starting with the point rather than a
+    company name, one example per point, a clear order (answer, evidence, why it matters here), no
+    padding or repetition, British spelling, and within any word limit.
+  - The same rules are in the skill, so they apply outside the dashboard too.
+
 ### 2 January 2027
 
 **Fixes for opening application forms in the chat**
