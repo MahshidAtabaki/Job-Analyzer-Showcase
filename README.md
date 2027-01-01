@@ -48,6 +48,27 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 
 ## Changelog
 
+### 1 January 2027 (later)
+
+**The chat can open application forms built with JavaScript**
+
+- **Why:** many application forms (Ashby, Workday, SmartRecruiters, Teamtailor and most company career
+  sites) are built by JavaScript in the browser. Claude's web fetch only downloads the raw page, so for these
+  it saw an empty shell: it couldn't tell you what the form asks, or help answer its questions.
+- **What changed:**
+  - The chat has a new tool, **render_page**. It opens the page in your own Chrome, in the background with
+    no window, lets the JavaScript run, and gives Claude the visible text and every form field: the
+    question, the type, whether it's required, and the choices. If the form is behind a button, Claude
+    can press it (for example "Apply"). While it works, the chat says "Opening … in a browser".
+  - It's read only: it can't sign in, fill in or submit anything, and it starts with a fresh, empty
+    browser profile, so none of your logins or cookies are used.
+  - It uses Chrome, or Chromium, Edge or Brave if that's what you have. Nothing new to install. It's only
+    added to chat runs, so analyses stay as lean as before, and a chat that uses it stays around 10k
+    tokens.
+  - The visa step uses it too: when the company's application page arrives empty, it's opened in the
+    browser before being checked for sponsorship and security clearance wording.
+  - On Node older than 22 it still renders pages, but can't press buttons.
+
 ### 1 January 2027
 
 **Mark as applied works from the start**
