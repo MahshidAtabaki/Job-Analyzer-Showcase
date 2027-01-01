@@ -48,6 +48,28 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 
 ## Changelog
 
+### 2 January 2027
+
+**Fixes for opening application forms in the chat**
+
+- **Why:** asked to "try again" on an Ashby form, the chat still said it could only see the job title
+  and asked you to paste the questions. It answered from the earlier replies in the conversation instead of
+  trying the new browser tool. Separately, any chat reply that took longer than 15 seconds ended with a
+  false "Claude's reply was interrupted" message, even though the reply arrived.
+- **What changed:**
+  - Claude is told plainly that it has the browser tool, that Ashby, Workday, SmartRecruiters,
+    Teamtailor, Workable and company career sites need it, and that it must try it before saying it can't
+    see a form, even if earlier messages said a page wouldn't load.
+  - Ashby forms are read from Ashby's own page data first, which gives each question exactly as written,
+    with its description (for example a word limit) and its choices, with no browser needed. If that
+    doesn't work, the browser opens the job's application tab directly.
+  - Chrome is found in more places on a Mac: installed just for you in your own Applications folder,
+    Chrome Beta or Canary, or anywhere Spotlight knows about.
+  - The Profile page's footer says whether application forms can be opened and with which browser
+    ("Opens application forms with Google Chrome"), and the app logs it when it starts.
+  - The false "interrupted" message is gone: the check for replies cut off by a restart no longer runs
+    while a reply is being saved.
+
 ### 1 January 2027 (later)
 
 **The chat can open application forms built with JavaScript**
