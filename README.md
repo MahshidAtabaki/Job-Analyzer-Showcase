@@ -48,6 +48,17 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 
 ## Changelog
 
+### 1 January 2027
+
+**Mark as applied works from the start**
+
+- **Why:** the **Mark as applied** button next to the progress line (Saved, Analyzed, Applying, Applied)
+  only appeared after a job had been analyzed. Jobs you applied to without analyzing, often PM roles, had
+  no visible way to move out of **To review**: the option was hidden in the ⋯ menu.
+- **What changed:** the button is there for every job, analyzed or not. Marking a job moves it from
+  **To review** to **Applied**, takes it out of the open count on the Designer / PM tabs, and a short
+  notice says where it went. **Undo** brings it back.
+
 ### 30 December 2026
 
 **Re-check the fit when your CV changes**
