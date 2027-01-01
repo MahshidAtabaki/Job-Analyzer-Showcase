@@ -48,6 +48,17 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 
 ## Changelog
 
+### 2 January 2027 (night)
+
+**Updates reach the Mac within a few minutes**
+
+- **Why:** the Mac checked for new versions every 30 minutes, so a fix could take up to half an hour to
+  arrive, and trying it straight away still showed the old behaviour.
+- **What changed:** the Mac now checks every 2 minutes. A new version usually arrives within about
+  3 minutes of being published (if an analysis or chat is running, it waits for that to finish first,
+  as before), and the open dashboard reloads itself. Each check is one small download from GitHub, so
+  it costs nothing noticeable and uses no Claude tokens.
+
 ### 2 January 2027 (evening)
 
 **Things that stay on your CV only, and a ready answer for notice period**
