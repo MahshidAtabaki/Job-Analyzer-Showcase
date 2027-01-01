@@ -48,6 +48,23 @@ https://github.com/user-attachments/assets/c5b1b958-797c-4e6f-a215-0819fd5f4a3a
 
 ## Changelog
 
+### 2 January 2027 (evening)
+
+**Things that stay on your CV only, and a ready answer for notice period**
+
+- **Why:** some things on your CV (the hackathon win) should stay there and nowhere else, but Claude could
+  bring them up in cover letters and answers. And your notice period needs the same careful wording every
+  time it's asked.
+- **What changed:**
+  - A new **Only on my CV** box on the Profile page, one item per line. Claude never mentions, describes or
+    hints at these in cover letters, application answers, interview prep or anything else it writes, and
+    doesn't use them as evidence. They can stay as a line on a tailored CV, as on your current CV. It
+    starts with the hackathon; edit it any time.
+  - A new **Notice period** box on the Profile page, filled in with: "My notice period is three months, but
+    I would be happy to discuss an earlier start with my manager once I have an offer." Whenever a form or
+    recruiter asks about notice period, availability or start date, Claude uses this wording, only
+    shortening it for a short field. If a field takes just a number, it tells you what to enter.
+
 ### 2 January 2027 (later)
 
 **Application answers in copyable boxes, written to match the real problem**
